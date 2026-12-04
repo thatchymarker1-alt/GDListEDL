@@ -32,7 +32,7 @@ export default {
                         v-if="verificationMobile"
                         :src="\`./assets/phone-landscape\${dark ? '-dark' : ''}.svg\`"
                         alt="Mobile"
-                        style="width: 16px; height: 16px; vertical-align: middle;"
+                        style="width: 16px; height: 16px; vertical-align: middle; display: inline-block; margin-left: 4px;"
                     >
                 </p>
             </template>
@@ -48,7 +48,7 @@ export default {
                         v-if="verificationMobile"
                         :src="\`./assets/phone-landscape\${dark ? '-dark' : ''}.svg\`"
                         alt="Mobile"
-                        style="width: 16px; height: 16px; vertical-align: middle;"
+                        style="width: 16px; height: 16px; vertical-align: middle; display: inline-block; margin-left: 4px;"
                     >
                 </p>
             </template>
@@ -67,7 +67,7 @@ export default {
                         v-if="verificationMobile"
                         :src="\`./assets/phone-landscape\${dark ? '-dark' : ''}.svg\`"
                         alt="Mobile"
-                        style="width: 16px; height: 16px; vertical-align: middle;"
+                        style="width: 16px; height: 16px; vertical-align: middle; display: inline-block; margin-left: 4px;"
                     >
                 </p>
             </template>
