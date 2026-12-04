@@ -1,3 +1,4 @@
+
 export default {
     props: {
         author: {
@@ -12,6 +13,14 @@ export default {
             type: String,
             required: true,
         },
+        verificationMobile: {
+            type: Boolean,
+            default: false,
+        },
+        dark: {
+            type: Boolean,
+            default: false,
+        },
     },
     template: `
         <div class="level-authors">
@@ -19,6 +28,12 @@ export default {
                 <div class="type-title-sm">Creator & Verifier</div>
                 <p class="type-body">
                     <span>{{ author }}</span>
+                    <img
+                        v-if="verificationMobile"
+                        :src="\`./assets/phone-landscape\${dark ? '-dark' : ''}.svg\`"
+                        alt="Mobile"
+                        style="width: 16px; height: 16px; vertical-align: middle;"
+                    >
                 </p>
             </template>
             <template v-else-if="creators.length === 0">
@@ -29,19 +44,31 @@ export default {
                 <div class="type-title-sm">Verifier</div>
                 <p class="type-body">
                     <span>{{ verifier }}</span>
+                    <img
+                        v-if="verificationMobile"
+                        :src="\`./assets/phone-landscape\${dark ? '-dark' : ''}.svg\`"
+                        alt="Mobile"
+                        style="width: 16px; height: 16px; vertical-align: middle;"
+                    >
                 </p>
             </template>
             <template v-else>
                 <div class="type-title-sm">Creators</div>
                 <p class="type-body">
-                    <template v-for="(creator, index) in creators" :key="\`creator-\$\{creator\}\`">
-                        <span >{{ creator }}</span
+                    <template v-for="(creator, index) in creators" :key="\`creator-\${creator}\`">
+                        <span>{{ creator }}</span
                         ><span v-if="index < creators.length - 1">, </span>
                     </template>
                 </p>
                 <div class="type-title-sm">Verifier</div>
                 <p class="type-body">
                     <span>{{ verifier }}</span>
+                    <img
+                        v-if="verificationMobile"
+                        :src="\`./assets/phone-landscape\${dark ? '-dark' : ''}.svg\`"
+                        alt="Mobile"
+                        style="width: 16px; height: 16px; vertical-align: middle;"
+                    >
                 </p>
             </template>
             <div class="type-title-sm">Publisher</div>
