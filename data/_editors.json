@@ -1,27 +1,27 @@
 [
     {
         "role": "owner",
-        "name": "List Owner",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "name": "Thatchymarker",
+        "link": "https://www.youtube.com/@Thatchymarker"
     },
     {
         "role": "admin",
-        "name": "List Admin",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "name": "Applz814",
+        "link": "https://www.youtube.com/@Applz814"
     },
     {
         "role": "helper",
-        "name": "List Helper",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "name": "Nobody Yet",
+        "link": "https://www.youtube.com/@EDL_Unassigned"
     },
     {
         "role": "trial",
-        "name": "Trial List Helper",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "name": "Nobody Yet",
+        "link": "https://www.youtube.com/@EDL_Unassigned"
     },
     {
         "role": "dev",
-        "name": "List Coder",
-        "link": "https://www.youtube.com/@Prometheus_Alt"
+        "name": "Thatchymarker",
+        "link": "https://www.youtube.com/@Thatchymarker"
     }
 ]
