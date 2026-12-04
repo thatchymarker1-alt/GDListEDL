@@ -13,6 +13,7 @@
             "link": "https://www.youtube.com/watch?v=00000000000",
             "percent": 100,
             "hz": 60
+            "mobile": true
         }
     ]
 }
