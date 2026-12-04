@@ -1,0 +1,18 @@
+{
+    "id": 119745412,
+    "name": "SLH Easy",
+    "author": "Arikku",
+    "creators": ["Arikku"],
+    "verifier": "Applz814",
+    "verification": "https://www.youtube.com/watch?v=00000000000",
+    "percentToQualify": 75,
+    "password": "Not Copyable",
+    "records": [
+        {
+            "user": "Thatchymarker",
+            "link": "https://www.youtube.com/watch?v=00000000000",
+            "percent": 100,
+            "hz": 480
+        }
+    ]
+}
