@@ -2,7 +2,7 @@
 /**
  * Numbers of decimal digits to round to
  */
-const scale = 3;
+const scale = 2;
 
 /**
  * Pointercrate 100% completion point values.
